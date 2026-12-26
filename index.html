@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Плавдомское золотое кольцо-2027 — экспедиция «Парадокса»</title>
+<meta name="description" content="Экспедиция плавучего дома: 3600 км, 51 день, 13 регионов. Атлас Волги, непрерывность связи, норматив автономности. Приглашаем партнёров.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0D2136; --navy2:#14344E; --gold:#F3B219; --cream:#F5ECD6;
+  --teal:#7FB3A8; --grey:#98AAB6; --line:rgba(243,178,25,.25);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Rubik',system-ui,sans-serif;background:var(--navy);color:var(--cream);line-height:1.6}
+.container{max-width:1080px;margin:0 auto;padding:0 28px}
+section{padding:64px 0;border-top:1px solid rgba(152,170,182,.15)}
+h1,h2,h3{line-height:1.15}
+h2{font-size:32px;font-weight:800;color:var(--gold);margin-bottom:8px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.lead{color:var(--grey);font-size:17px;max-width:760px}
+.gold{color:var(--gold)}
+em{font-style:normal;color:var(--gold)}
+
+/* hero */
+.hero{padding:80px 0 56px;border:none;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:44px;font-weight:800;max-width:900px;margin:0 auto}
+.hero .sub{color:var(--cream);font-size:19px;max-width:780px;margin:22px auto 0}
+.hero .arc{position:absolute;opacity:.5}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;max-width:1000px;margin:44px auto 0}
+.stat{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:18px 10px}
+.stat b{display:block;font-size:26px;font-weight:800;color:var(--gold)}
+.stat span{font-size:12.5px;color:var(--grey)}
+
+/* products */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.prod{background:var(--navy2);border:1px solid var(--line);border-radius:16px;padding:24px 20px}
+.prod .n{font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.1em}
+.prod h3{font-size:18px;margin:8px 0;color:var(--cream)}
+.prod p{font-size:14px;color:var(--grey)}
+
+/* positioning */
+.quote{background:linear-gradient(135deg,var(--navy2),#0F2A42);border-left:4px solid var(--gold);border-radius:0 16px 16px 0;padding:26px 30px;margin-top:26px;font-size:19px;color:var(--cream)}
+.quote small{display:block;margin-top:10px;color:var(--teal);font-size:14px}
+
+/* map */
+.map-img{width:100%;border-radius:16px;margin-top:28px;border:1px solid var(--line)}
+
+/* sponsors table */
+table{width:100%;border-collapse:collapse;margin-top:28px;font-size:14.5px}
+th{color:var(--gold);text-align:left;padding:12px 14px;border-bottom:2px solid var(--gold);font-weight:700}
+td{padding:12px 14px;border-bottom:1px solid rgba(152,170,182,.2);vertical-align:top}
+td.p{white-space:nowrap;color:var(--gold);font-weight:700}
+.note{color:var(--grey);font-size:13.5px}
+
+/* bridges */
+.bridge{background:var(--navy2);border-radius:14px;padding:18px 22px;margin-top:12px;font-size:14.5px;border:1px solid rgba(152,170,182,.18)}
+.bridge b{color:var(--gold)}
+.bridge p{color:var(--cream);margin-top:6px;font-style:italic}
+
+/* mechanics */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.card{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{color:var(--gold);font-size:17px;margin-bottom:10px}
+.card ul{list-style:none}
+.card li{padding:7px 0 7px 22px;position:relative;color:var(--cream);font-size:14.5px;border-bottom:1px dashed rgba(152,170,182,.15)}
+.card li:last-child{border:none}
+.card li::before{content:"⚓";position:absolute;left:0;color:var(--teal);font-size:12px}
+
+/* cta */
+.cta{padding:70px 0}
+.cta .box{background:linear-gradient(135deg,var(--navy2),#1A3C5A);border:2px solid var(--gold);border-radius:24px;padding:52px;text-align:center;position:relative;overflow:hidden}
+.cta h2{margin-bottom:14px}
+.cta p{color:var(--cream);max-width:640px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:14px 34px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn:hover{background:#FFC633}
+.contact{margin-top:18px;color:var(--grey);font-size:14px}
+
+footer{padding:30px 0;color:var(--grey);font-size:13px;text-align:center;border-top:1px solid rgba(152,170,182,.15)}
+
+@media(max-width:820px){
+  .hero h1{font-size:30px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  h2{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="kicker">Экспедиция плавучего дома «Парадокс» · приглашение партнёрам</span>
+    <h1>Плавдомское золотое кольцо <span class="gold">2027</span></h1>
+    <p class="sub">Дом на воде идёт 3600 км по Волге, Оке и каналу имени Москвы — и показывает стране реку изнутри: от Самары до Москвы-реки и обратно. Первое фотоописание волжских берегов со времён братьев Чернецовых.</p>
+    <div class="stats">
+      <div class="stat"><b>3600 км</b><span>судовой ход</span></div>
+      <div class="stat"><b>51 день</b><span>09.04 — 29.05.2027</span></div>
+      <div class="stat"><b>13</b><span>регионов России</span></div>
+      <div class="stat"><b>16</b><span>городов 100+ тыс. жителей</span></div>
+      <div class="stat"><b>9,4 млн</b><span>человек живут на берегах маршрута</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- СУТЬ -->
+<section>
+  <div class="container">
+    <span class="kicker">Позиционирование</span>
+    <h2>Умный люкс</h2>
+    <p class="lead">Жизнь на воде обычно означает яхту — и яхтенные цены. Плавдом переворачивает формулу: <em>роскошь вида и стола при инженерной простоте быта</em>. Дом автономен: энергия — от солнца, вода — из реки, тепло — из печи. Свобода без потери комфорта, движение без гостиниц, премиум без яхтенных наценок.</p>
+    <div class="quote">
+      «Менять пейзаж, не меняя дом»
+      <small>— и менять его 51 день подряд: 74 населённых пункта, 6 шлюзований ГЭС, три города-миллионника на маршруте</small>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОДУКТЫ ЭКСПЕДИЦИИ -->
+<section>
+  <div class="container">
+    <span class="kicker">Что получает партнёр</span>
+    <h2>Пять продуктов экспедиции</h2>
+    <p class="lead">Не «реклама на борту», а измеримые артефакты с именем партнёра:</p>
+    <div class="grid-3">
+      <div class="prod"><div class="n">01</div><h3>Атлас Волги: 100 панорам</h3><p>Панорамы обоих берегов во всех 74 точках маршрута, снятые с пришвартованного дома в выбранную погоду. Интерактивный веб-атлас — подарок городам и вечный онлайн-объект с именем партнёра.</p></div>
+      <div class="prod"><div class="n">02</div><h3>Непрерывность связи</h3><p>51 день дом живёт вне дорог и сёл — и не выпадает из сети: прогнозы, телеметрия, контент ежедневно. Живое доказательство сервиса оператора там, «где кончается карта».</p></div>
+      <div class="prod"><div class="n">03</div><h3>Норматив автономности</h3><p>Публичный замер энергобаланса дома: солнце 2,8 кВт, аккумуляторы 19,2 кВт·ч, генератор 2,2 кВт. Суточные графики апреля и мая — данные, которых нет ни в одном тест-лаб.</p></div>
+      <div class="prod"><div class="n">04</div><h3>Атлас стоянок</h3><p>Инвентаризация водной инфраструктуры 13 регионов: где реально встать, причалы, заправки, сервис. Инструмент для развития водного туризма — разведка, которой нет ни у одного региона.</p></div>
+      <div class="prod"><div class="n">05</div><h3>Медиа-сериал</h3><p>51 день историй с борта: посты, видео, рецепты камбуза, шлюзы и штормы. Распределение через авторские каналы и медиапартнёров — ежедневное присутствие бренда в контенте.</p></div>
+      <div class="prod"><div class="n">+</div><h3>Отчёт реальной эксплуатацией</h3><p>Моторы, панели, аккумуляторы, канализация — всё партнёрское железо проходит 3600 км под замерами. «Проверено Волгой» — аргумент, который не купит ни один тест-пилот.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- МАРШРУТ -->
+<section>
+  <div class="container">
+    <span class="kicker">Маршрут</span>
+    <h2>Кольцо: Самара → Волга → Ока → Канал → Москва-река → Самара</h2>
+    <p class="lead">Тольятти · Ульяновск · Казань · Чебоксары · Нижний Новгород · Кострома · Ярославль · Рыбинск · Углич · Дубна · Москва-река · Жуковский · Коломна · Рязань · Касимов · Муром · и обратно. Календарь хода по дням прилагается.</p>
+    <img class="map-img" src="route-2027-map.png" alt="Карта маршрута Плавдомского золотого кольца 2027">
+  </div>
+</section>
+
+<!-- ПАКЕТЫ -->
+<section>
+  <div class="container">
+    <span class="kicker">Спонсорские пакеты</span>
+    <h2>Один большой — и система малых</h2>
+    <table>
+      <tr><th>Пакет</th><th>Взнос</th><th>Суть</th></tr>
+      <tr><td><b>Титульный партнёр</b></td><td class="p">3 500 000 ₽</td><td>Имя в названии экспедиции, логотип на борту и в каждой панораме атласа, ко-брендинг всего контента, 16 «дней открытого плавдома» для встреч в регионах, все данные экспедиции</td></tr>
+      <tr><td><b>Партнёр связи</b></td><td class="p">1 200 000 ₽</td><td>«Дом, который всегда на связи»: собственное оборудование на борту, ежедневная демонстрация непрерывности, данные по маршруту</td></tr>
+      <tr><td><b>Энергетический партнёр</b></td><td class="p">1 200 000 ₽</td><td>Солнечные панели и аккумуляторы на борту, публичный норматив автономности на вашем железе, ежедневные графики под вашим брендом</td></tr>
+      <tr><td><b>Моторный партнёр</b></td><td class="p">2 000 000 ₽<br><span class="note">товаром: 2 двигателя</span></td><td>Два новых мотора несут экспедицию; фильм-демо «замена двух двигателей за 4 часа»; атлас хода на вашей технике</td></tr>
+      <tr><td><b>Партнёр камбуза</b></td><td class="p">800 000 ₽</td><td>Премиум-продукт в кадре 51 день: завтраки, ужины, рецепты. «Умный люкс» — премиум без яхтенных цен</td></tr>
+      <tr><td><b>Партнёр защиты</b></td><td class="p">страховое покрытие</td><td>Сложный страховой продукт: жилой дом в дальнем походе. Витринный кейс для сегмента судов и экспедиций</td></tr>
+      <tr><td><b>Партнёры маршрута</b></td><td class="p">30–50 000 ₽</td><td>«Стоянка имени...»: слоты в атласе у каждого из 74 пунктов, интеграция в день захода — для локальных брендов регионов</td></tr>
+      <tr><td><b>Экипаж (подписка)</b></td><td class="p">500 ₽/мес</td><td>Сообщество читателей: ранний доступ, закрытый бортжурнал, живые голосовые с мостика</td></tr>
+    </table>
+    <p class="note" style="margin-top:16px">Региональные министерства туризма 13 регионов — партнёры поддержкой: стоянки, пресс-события, доступ к инфраструктуре. Для титульного партнёра это строка «маршрут поддержан 13 регионами».</p>
+  </div>
+</section>
+
+<!-- БЮДЖЕТ -->
+<section>
+  <div class="container">
+    <span class="kicker">Механика и деньги</span>
+    <h2>Прозрачный бюджет экспедиции</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Куда идут деньги</h3>
+        <ul>
+          <li>Топливо АИ-92: 7254 л (2 л/км, с резервом курса) — 1 000 000 ₽</li>
+          <li>Еда, команда, стоянки, шлюзы — 1 300 000 ₽</li>
+          <li>Резерв на непредвиденное — 700 000 ₽</li>
+          <li>Производство медиа (камеры 360°, таймлапс, дрон) — 300 000 ₽</li>
+          <li>Программа года: команда, развитие, следующий сезон — 6 700 000 ₽</li>
+          <li><b style="color:var(--gold)">Итого к сбору — 10 000 000 ₽</b></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Почему это работает</h3>
+        <ul>
+          <li>Плавдом уже построен и ходит — партнёр платит не за стройку, а за состоявшуюся машину</li>
+          <li>Команда несёт производство контента сама: студия — на борту</li>
+          <li>Каждый продукт проверен: глобусы и интерактивы уже в открытом доступе</li>
+          <li>Один титульный пакет закрывает треть бюджета — остальное собирается системой малых пакетов</li>
+          <li>Каждый сезон — новая экспедиция: отношения с партнёром длятся годами, а не 51 день</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТ -->
+<section class="cta">
+  <div class="container">
+    <div class="box">
+      <h2>Обсудить участие</h2>
+      <p>Пришлём полный медиакит с календарём хода, примерами панорам и детальными пакетами. Первые заходы в города — апрель 2027, переговоры начинаем сейчас.</p>
+      <a class="btn" href="https://t.me/volgajoy">Написать капитану</a>
+      <p class="contact">Александр Бердников · плавдом «Парадокс» · Самара · t.me/volgajoy</p>
+    </div>
+  </div>
+</section>
+
+<footer>Плавдомское золотое кольцо · 09.04–29.05.2027 · плавдом «Парадокс» · Самара</footer>
+
+</body>
+</html>
